@@ -4,7 +4,7 @@ class WheelsBe < Formula
 
   LUCLI_REPO = "wheels-dev/LuCLI"
   LUCLI_VERSION = "0.6.2.4"
-  MODULE_VERSION = "4.2.2-snapshot.3284"
+  MODULE_VERSION = "4.2.2-snapshot.3285"
   SQLITE_JDBC_VERSION = "3.49.1.0"
 
   # Track the framework version, not the LuCLI wrapper version. The wheels
@@ -30,12 +30,12 @@ class WheelsBe < Formula
 
   resource "wheels_module" do
     url "https://github.com/wheels-dev/wheels-snapshots/releases/download/v#{MODULE_VERSION}/wheels-module-#{MODULE_VERSION}.tar.gz"
-    sha256 "dc09cb5eb409dfa30bde8f0a02d709cc5afdf243f5f0882bdd51c156a565abe9"
+    sha256 "3eb54329ac15e06cceff8729d0a72e12ba395470b22d348707c59a55be36e182"
   end
 
   resource "wheels_core" do
     url "https://github.com/wheels-dev/wheels-snapshots/releases/download/v#{MODULE_VERSION}/wheels-core-#{MODULE_VERSION}.zip"
-    sha256 "ab0515ced47ba0cac0dcefe7cb220afacd4b70ffa979ed3ccdffed913b650bb4"
+    sha256 "f7902686b1233a196ba1c1fce31b6abd840142e76a546990fa14ceddb7d667a3"
   end
 
   # The offline documentation bundle: the prebuilt Astro/Starlight guides and
@@ -46,7 +46,7 @@ class WheelsBe < Formula
   # (~32 MB); the full multi-version site is ~1.3 GB.
   resource "wheels_docs" do
     url "https://github.com/wheels-dev/wheels-snapshots/releases/download/v#{MODULE_VERSION}/wheels-docs-#{MODULE_VERSION}.zip"
-    sha256 "6d660135db87b75954c5be5099b11ee533bcaea29d74ad4453d7ed1328131027"
+    sha256 "160e63d5b91ba6865eab6394e01814807e2b047bd2b1361e09cbb9e0e9560c57"
   end
 
   # SQLite JDBC driver for the zero-config datasource emitted by `wheels new`.
